@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in | THIWASCO</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body class="auth-body">
+    <main class="auth-layout">
+      <section class="auth-copy">
+        <div class="brand">
+          <span class="brand-mark">T</span>
+          <div>
+            <strong>THIWASCO</strong>
+            <span>Smart Water Surveillance</span>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">Operations portal</p>
+          <h1>Monitor water quality with confidence.</h1>
+          <p class="auth-lede">Sign in to review sensor readings, respond to alerts, generate reports, and manage operational thresholds.</p>
+        </div>
+        <div class="auth-highlights">
+          <span>Live readings</span>
+          <span>Alert workflow</span>
+          <span>Reports</span>
+        </div>
+      </section>
+
+      <section class="auth-card">
+        <div>
+          <p class="eyebrow">Secure access</p>
+          <h2>Sign in</h2>
+        </div>
+        <form id="loginForm" class="stack">
+          <label>
+            Email
+            <input id="email" name="email" type="email" autocomplete="username" required>
+          </label>
+          <label>
+            Password
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <button type="submit">Sign in</button>
+        </form>
+        <p id="loginStatus" class="muted">Use your THIWASCO administrator or operator account.</p>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" hidden></div>
+    <script src="/static/common.js"></script>
+    <script src="/static/login.js"></script>
+  </body>
+</html>
